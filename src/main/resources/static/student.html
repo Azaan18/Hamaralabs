@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Snapshot | Digital ATL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/student.css">
+</head>
+<body>
+<button class="hamburger" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+<aside class="drawer" id="drawer">
+  <div class="drawer-user" id="drawerUser"></div>
+  <a href="/student.html">Student Snapshot</a>
+  <button class="snap-btn" id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<main class="snap">
+  <h1 class="snap-title">Student Snapshot | Digital ATL</h1>
+  <hr>
+  <div class="details">
+    <span>School:-</span><select id="school" disabled><option></option></select>
+    <span>Student:-</span><select id="student" disabled><option></option></select>
+  </div>
+  <hr>
+
+  <nav class="snap-tabs" id="tabs">
+    <button class="snap-tab" data-tab="competitions"><i class="fa-solid fa-user"></i> Student Competitions</button>
+    <button class="snap-tab" data-tab="courses"><i class="fa-solid fa-book"></i> Student Courses</button>
+    <button class="snap-tab active" data-tab="activities"><i class="fa-solid fa-flask-vial"></i> Student Tinkering Activities</button>
+    <button class="snap-tab" data-tab="sessions"><i class="fa-solid fa-handshake"></i> Student Sessions</button>
+    <button class="snap-tab" data-tab="pathway"><i class="fa-solid fa-route"></i> Learning Pathway</button>
+  </nav>
+
+  <section id="panel"></section>
+</main>
+
+<dialog id="dlg"></dialog>
+<script src="js/common.js"></script>
+<script src="js/student.js"></script>
+</body>
+</html>

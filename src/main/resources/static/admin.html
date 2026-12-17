@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Digital ATL</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topbar" id="topbar"></header>
+
+<main class="container">
+  <h1 class="page-title">Admin Dashboard <span>|</span> Digital ATL</h1>
+  <section class="stats" id="stats"></section>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-tab="activities"><i class="fa-solid fa-flask-vial"></i> Tinkering Activities</button>
+    <button class="tab" data-tab="assign"><i class="fa-solid fa-user-plus"></i> Assign Activity</button>
+    <button class="tab" data-tab="submissions"><i class="fa-solid fa-clipboard-check"></i> Submissions</button>
+    <button class="tab" data-tab="students"><i class="fa-solid fa-user-graduate"></i> Students</button>
+  </nav>
+
+  <section id="panel"></section>
+</main>
+
+<dialog id="dlg"></dialog>
+<script src="js/common.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

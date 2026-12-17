@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Digital ATL</title></head>
+<body>
+<script src="js/common.js"></script>
+<script>
+  // Send people to their dashboard, or to login if there is no session.
+  api("/users/me")
+    .then((me) => location.replace(me.role === "ADMIN" ? "/admin.html" : "/student.html"))
+    .catch(() => location.replace("/login.html"));
+</script>
+</body></html>
